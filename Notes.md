@@ -1,0 +1,1 @@
+To calculate total number of rows maybe I can use view with reduce function _count. Though I need to check if I can use it with Mango.
